@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Several papers are accepted by the Conference on Neural Information Processing Systems **(NeurIPS)** 2026.
+Two papers are accepted by the Conference on Neural Information Processing Systems **(NeurIPS)** 2026.

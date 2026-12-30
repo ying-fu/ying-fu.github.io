@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Yiming Liu | 刘益鸣
-# redirect: https://yunhao-zou.github.io/
-description: PhD,2023-Now
-img: assets/img/students/liuyiming.jpg
-importance: 7
+title: Beiyuan Zhang | 张倍源
+redirect: https://beiyuan-zhang.github.io/
+description: PhD,2025-Now
+img: assets/img/students/zhangbeiyuan.jpg
+importance: 10
 category: Current
 related_publications: true
 ---

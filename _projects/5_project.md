@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Hesong Li | 李和松
-# redirect: https://yunhao-zou.github.io/
+title: Yingping Liang | 梁瑛平
+redirect: https://sites.google.com/view/yingpingliang/home
 description: PhD,2022-Now
-img: assets/img/students/lihesong.jpg
+img: assets/img/students/liangyingping.jpg
 importance: 2
 category: Current
 related_publications: true

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Jianan Wang | 王嘉楠
-# redirect: https://yunhao-zou.github.io/
+title: Cuiling Wu | 吴翠灵
+redirect: https://github.com/wucuiling
 description: PhD,2023-Now
-img: assets/img/students/wangjianan.jpg
+img: assets/img/students/wucuiling.jpg
 importance: 4
 category: Current
 related_publications: true
