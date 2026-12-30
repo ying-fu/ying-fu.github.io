@@ -411,8 +411,8 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-is-accepted-by-transactions-on-geoscience-and-remote-sensing-tgrs",
           title: 'One paper is accepted by Transactions on Geoscience and Remote Sensing (TGRS).',
           description: "",
-          section: "News",},{id: "news-several-papers-are-accepted-by-the-conference-on-neural-information-processing-systems-neurips-2026",
-          title: 'Several papers are accepted by the Conference on Neural Information Processing Systems (NeurIPS)...',
+          section: "News",},{id: "news-two-papers-are-accepted-by-the-conference-on-neural-information-processing-systems-neurips-2026",
+          title: 'Two papers are accepted by the Conference on Neural Information Processing Systems (NeurIPS)...',
           description: "",
           section: "News",},{id: "news-one-paper-is-accepted-by-ieee-transactions-on-pattern-analysis-and-machine-intelligence-tpami",
           title: 'One paper is accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence...',
@@ -420,9 +420,12 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-is-accepted-by-transactions-on-geoscience-and-remote-sensing-tgrs",
           title: 'One paper is accepted by Transactions on Geoscience and Remote Sensing (TGRS).',
           description: "",
-          section: "News",},{id: "projects-yiming-liu-刘益鸣",
-          title: 'Yiming Liu | 刘益鸣',
-          description: "PhD,2023-Now",
+          section: "News",},{id: "news-one-paper-is-accepted-by-ieee-transactions-on-pattern-analysis-and-machine-intelligence-tpami",
+          title: 'One paper is accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence...',
+          description: "",
+          section: "News",},{id: "projects-beiyuan-zhang-张倍源",
+          title: 'Beiyuan Zhang | 张倍源',
+          description: "PhD,2025-Now",
           section: "Projects",handler: () => {
               window.location.href = "/projects/10_project/";
             },},{id: "projects-rui-liu-刘睿",
@@ -435,11 +438,16 @@ ninja.data = [{
           description: "PhD,2025-Now",
           section: "Projects",handler: () => {
               window.location.href = "/projects/12_project/";
-            },},{id: "projects-beiyuan-zhang-张倍源",
-          title: 'Beiyuan Zhang | 张倍源',
-          description: "PhD,2025-Now",
+            },},{id: "projects-yiming-liu-刘益鸣",
+          title: 'Yiming Liu | 刘益鸣',
+          description: "PhD,2024-Now",
           section: "Projects",handler: () => {
               window.location.href = "/projects/13_project/";
+            },},{id: "projects-changyu-gu-顾昌宇",
+          title: 'Changyu Gu | 顾昌宇',
+          description: "PhD,2025-Now",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/14_project/";
             },},{id: "projects-linwei-chen-陈林蔚",
           title: 'Linwei Chen | 陈林蔚',
           description: "PhD,2021-2025",
@@ -455,13 +463,13 @@ ninja.data = [{
           description: "PhD,2021-2025",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-yingping-liang-梁瑛平",
-          title: 'Yingping Liang | 梁瑛平',
-          description: "PhD,2022-Now",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
             },},{id: "projects-hesong-li-李和松",
           title: 'Hesong Li | 李和松',
+          description: "PhD,2021-Now",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_project/";
+            },},{id: "projects-yingping-liang-梁瑛平",
+          title: 'Yingping Liang | 梁瑛平',
           description: "PhD,2022-Now",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
@@ -470,13 +478,13 @@ ninja.data = [{
           description: "PhD,2022-Now",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
-            },},{id: "projects-jianan-wang-王嘉楠",
-          title: 'Jianan Wang | 王嘉楠',
+            },},{id: "projects-cuiling-wu-吴翠灵",
+          title: 'Cuiling Wu | 吴翠灵',
           description: "PhD,2023-Now",
           section: "Projects",handler: () => {
               window.location.href = "/projects/7_project/";
-            },},{id: "projects-cuiling-wu-吴翠灵",
-          title: 'Cuiling Wu | 吴翠灵',
+            },},{id: "projects-jianan-wang-王嘉楠",
+          title: 'Jianan Wang | 王嘉楠',
           description: "PhD,2023-Now",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_project/";
